@@ -1,1 +1,3 @@
-Welcome to the opengl-playground wiki!
+In progress...
+
+See [Basic Object oriented Programming](https://github.com/gregdegruy/opengl-playground/wiki/Basic-Object-oriented-Programming) for the most updated content.
